@@ -169,6 +169,8 @@ p{margin:0}
 .result{display:flex;align-items:baseline;gap:12px;margin-top:20px;padding:14px 18px;border-left:4px solid var(--ok);background:var(--bg)}
 .result b{font-size:28px;font-weight:800;color:var(--ok);white-space:nowrap}
 .result span{color:var(--mute);font-size:15px}
+.nda{display:flex;gap:8px;align-items:flex-start;margin-top:14px;font-size:14px;color:var(--mute)}
+.nda::before{content:"";flex:none;width:14px;height:16px;margin-top:3px;border-radius:3px;background:var(--mute);clip-path:polygon(15% 45%,15% 30%,30% 10%,70% 10%,85% 30%,85% 45%,100% 45%,100% 100%,0 100%,0 45%,15% 45%,30% 45%,70% 45%,70% 32%,60% 22%,40% 22%,30% 32%,30% 45%)}
 .built h4{margin:0 0 10px;font-size:15px;color:var(--mute);font-weight:600}
 .built ul{margin:0;padding:0;list-style:none}
 .built li{padding:9px 0 9px 26px;position:relative;border-bottom:1px solid var(--rule)}
@@ -186,9 +188,10 @@ p{margin:0}
     <article class="case">
       <div>
         <span class="tag">Core42 (G42) · Government</span>
-        <h3>Taking a low-code government platform live</h3>
-        <p class="chal">An Abu Dhabi government entity needed its low-code/no-code platform built and released to production on a fixed deadline.</p>
+        <h3>A no-code builder for a government entity</h3>
+        <p class="chal">A government entity needed a low-code/no-code platform that lets non-technical teams design, publish and manage their own digital experiences without writing code, with an AI assistant built into the builder. It had to reach production on a fixed deadline.</p>
         <div class="result"><b>Live</b><span>in production, with three core modules owned end to end</span></div>
+        <p class="nda">Product and client details are under NDA. I'm happy to walk through the architecture and my part in it during an interview.</p>
       </div>
       <div class="built">
         <h4>What I built</h4>
@@ -335,7 +338,7 @@ p{margin:0}
       <div class="stop"><span class="yr">2014 – 2016</span><h3>Sanisoft Technologies</h3><div class="rl">Software Associate</div><p>Payroll, loans, leave and attendance modules for an HRMS on .NET, Entity Framework and NHibernate.</p></div>
       <div class="stop"><span class="yr">2018 – 2021</span><h3>Elite Co.</h3><div class="rl">Senior Software Associate</div><p>Delivery, fleet and warehouse back ends for five GCC markets, with Google Maps route optimisation.</p></div>
       <div class="stop"><span class="yr">2021 – 2024</span><h3>Tekzone</h3><div class="rl">Lead Software Engineer</div><p>Sole developer behind SCM, an FTA-approved ERP, an HRMS and supplier and candidate portals.</p></div>
-      <div class="stop"><span class="yr">2025 – 2026</span><h3>Sobha Realty</h3><div class="rl">Senior Full Stack .NET Developer</div><p>SiteFactory, FlexGate, inspection apps and an AI-assisted Node.js migration on Azure.</p></div>
+      <div class="stop"><span class="yr">2025 – 2026</span><h3>Sobha Realty</h3><div class="rl">Senior Full Stack .NET Developer</div><p>SiteFactory, FlexGate, a Plant &amp; Machinery app and inspection apps on Azure.</p></div>
       <div class="stop now"><span class="yr">2026 – now</span><h3>Core42 (G42)</h3><div class="rl">Lead Software Engineer</div><p>A government platform taken to production, with AI coding standards for the team.</p></div>
     </div>
   </div>
@@ -410,11 +413,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <script>
 {
   const work = [
-    {org:'Core42 · Government', t:'Low-code government platform', d:'Three core modules, RBAC redesign and a notification operations console, now live in production.', tags:['Angular','.NET','Oracle','AI'], live:'Live'},
+    {org:'Core42 · Government', t:'No-code builder platform', d:'Low-code/no-code builder with an AI assistant for a government entity; three core modules, RBAC redesign and a notification console. Details under NDA.', tags:['Angular','.NET','Oracle','AI'], live:'Live'},
     {org:'Sobha Realty · Construction', t:'SiteFactory', d:'Construction management across five Azure SQL databases and 22 resource groups.', tags:['Blazor','.NET','SQL Server','Azure'], live:'Shipped'},
     {org:'Sobha Realty · RFID', t:'FlexGate', d:'RFID material tracking through site gates, plus a Plant & Machinery asset app.', tags:['React','.NET','SQL Server'], live:'Shipped'},
     {org:'Sobha Realty · Inspections', t:'Gate Pass, Food Safety & Medical Visit apps', d:'Inspection apps with documents and images in Blob Storage and full audit logging.', tags:['.NET','Azure'], live:'Shipped'},
-    {org:'Sobha Realty · Sales', t:'Sales dashboard & approvals', d:'Replaced Joget workflows in-house; delivered in five months on schedule with AI-assisted development.', tags:['React','Node.js','Azure','AI'], live:'Shipped'},
     {org:'Tekzone · Supply chain', t:'Supply Chain Management', d:'Microservices on .NET Core with Clean Architecture; 25% shorter procurement cycle.', tags:['.NET','SQL Server'], live:'Shipped'},
     {org:'Tekzone · Finance', t:'FTA-approved ERP back end', d:'Tax reporting and audit trails, deployed on IIS with SSL and Azure DevOps CI/CD.', tags:['.NET','SQL Server','Azure'], live:'Shipped'},
     {org:'Tekzone · HR', t:'HRMS', d:'Payroll, leave, attendance and biometric integration; 15% fewer payroll errors after tuning.', tags:['.NET','SQL Server'], live:'Shipped'},

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumayya Shahul Portfolio</title>
+<meta name="description" content="Sumayya Shahul, Principal Engineer in Dubai. Enterprise .NET, SQL Server and Azure engineer with 9+ years building business systems across the UAE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a senior engineer's site, calm, exact, confident
+   IDEA an architect's monograph: her career drawn as a layered system plan
+   PICTURE a full-width stack diagram (clients, API, data, cloud) with one request travelling through it
+   COLOUR white ground, black ink, concrete planes, safety yellow on the data core only
+   TYPE Hanken Grotesk throughout, contrast by weight
+   LAYOUT name across the top with figures at its right, diagram full width beneath; phone: name, diagram, figures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#f1f1ee);--mute:light-dark(#55554f,#b4b4ad);--plane:light-dark(#d8d8d4,#2b2b29);--plane2:light-dark(#ececea,#232322);--line:light-dark(#111111,#f1f1ee);--rule:light-dark(#cfcfca,#3a3a37);--hi:#ffe600;--hiink:#111111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:700}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.mute{color:var(--mute)}
+:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:12px max(5vw,16px)}
+.brand{font-weight:800;text-decoration:none;font-size:17px}
+.links{display:flex;flex-wrap:wrap;gap:4px 20px}
+.links a{text-decoration:none;font-weight:500;padding:8px 0;color:var(--mute)}
+.links a:hover{color:var(--ink)}
+@media(max-width:600px){.links{gap:2px 14px;font-size:15px}}
+</style>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Sumayya Shahul</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#work">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{padding-bottom:0}
+.head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 56px;align-items:end}
+.name{font-size:clamp(44px,7.4vw,88px);font-weight:800;line-height:.98}
+.role{font-size:clamp(19px,2vw,23px);font-weight:600;margin-top:16px}
+.lede{margin-top:14px;max-width:58ch;color:var(--mute);font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:2px solid var(--line);text-decoration:none;font-weight:700}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--hi);color:var(--hiink);border-color:var(--hi)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--line)}
+.figs div{padding:14px 0 12px;border-bottom:1px solid var(--rule)}
+.figs div:nth-child(odd){padding-right:16px}
+.figs b{display:block;font-size:clamp(30px,3.4vw,40px);font-weight:800;line-height:1;white-space:nowrap}
+.figs span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap head">
+    <div>
+      <h1 class="name">Sumayya Shahul</h1>
+      <p class="role">Principal Engineer, Application Development · Dubai, UAE</p>
+      <p class="lede">I design and build enterprise business systems on .NET, SQL Server and Azure: the APIs, the data layer underneath them and the pipelines that ship them. Nine years of real estate, construction, logistics and HR software across the UAE and GCC.</p>
+      <div class="cta">
+        <a class="btn solid" href="#contact">Get in touch</a>
+        <a class="btn" href="https://github.com/sumayyashahul-git">GitHub</a>
+      </div>
+    </div>
+    <div class="figs" aria-label="At a glance">
+      <div><b>9+ yrs</b><span>enterprise .NET</span></div>
+      <div><b>5</b><span>developers led offshore</span></div>
+      <div><b>5</b><span>GCC markets supported</span></div>
+      <div><b>3+ yrs</b><span>hands-on Azure</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.plan{margin-top:clamp(28px,4vw,48px);background:var(--plane2);border-block:1px solid var(--rule)}
+.plan .wrap{padding:clamp(20px,3vw,36px) max(5vw,16px)}
+.planhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;margin-bottom:16px;font-size:14px;color:var(--mute)}
+.planhead strong{color:var(--ink);font-size:15px}
+.stack{position:relative;display:grid;gap:14px}
+.layer{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;gap:16px;background:var(--plane);padding:14px 16px;border-left:4px solid var(--line)}
+.layer.core{background:var(--hi);color:var(--hiink);border-left-color:var(--hiink)}
+.layer h3{font-size:17px}
+.layer small{display:block;font-size:13px;opacity:.75;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--bg);color:var(--ink);border:1px solid var(--rule);padding:6px 12px;font-weight:600;font-size:15px;white-space:nowrap;box-shadow:0 2px 0 var(--rule)}
+.core .chip{background:#fffbe0;color:#111;border-color:#111}
+.layer:not(:last-child)::after{content:"";position:absolute;left:74px;bottom:-15px;width:2px;height:16px;background:var(--line)}
+.token{position:absolute;left:68px;width:14px;height:14px;border-radius:50%;background:var(--ink);border:3px solid var(--hi);top:0;animation:travel 6s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes travel{0%{top:4%}25%{top:30%}50%{top:56%}75%{top:82%}100%{top:4%}}
+@media(max-width:600px){.layer{grid-template-columns:minmax(0,1fr);gap:10px}.layer:not(:last-child)::after{left:24px}.token{left:18px}}
+</style>
+<section class="plan" aria-label="Where I work in the stack">
+  <div class="wrap">
+    <div class="planhead"><strong>The systems I build, layer by layer</strong><span>Highlighted: where I spend most of my depth</span></div>
+    <div class="stack">
+      <span class="token" aria-hidden="true"></span>
+      <div class="layer">
+        <div><h3>Client</h3><small>What users touch</small></div>
+        <div class="chips"><span class="chip">Blazor WebAssembly</span><span class="chip">Angular</span><span class="chip">React</span><span class="chip">RFID / IoT devices</span></div>
+      </div>
+      <div class="layer">
+        <div><h3>API &amp; services</h3><small>Business logic</small></div>
+        <div class="chips"><span class="chip">C# / .NET Core Web API</span><span class="chip">.NET 8 / 10</span><span class="chip">Dapper</span><span class="chip">Node.js / Express</span><span class="chip">Azure Functions</span></div>
+      </div>
+      <div class="layer core">
+        <div><h3>Data</h3><small>The system of record</small></div>
+        <div class="chips"><span class="chip">SQL Server stored procedures</span><span class="chip">Multi-database orchestration</span><span class="chip">PostgreSQL</span><span class="chip">Oracle</span><span class="chip">MySQL</span></div>
+      </div>
+      <div class="layer">
+        <div><h3>Cloud &amp; delivery</h3><small>Run, secure, ship</small></div>
+        <div class="chips"><span class="chip">Azure App Services</span><span class="chip">Azure AD SSO</span><span class="chip">AKS</span><span class="chip">Key Vault</span><span class="chip">GitHub Actions</span><span class="chip">AWS</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px 56px}
+.prose p+p{margin-top:14px}
+.prose{font-size:17px;max-width:68ch}
+@media(max-width:780px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about">
+  <div class="wrap two">
+    <h2>Engineer first, lead by habit</h2>
+    <div class="prose">
+      <p>I've spent my career building the software that keeps businesses running: sales and approval workflows for a real estate developer, operational systems for an industrial construction company and a logistics platform serving five GCC markets.</p>
+      <p>My strongest ground is the data layer. I write complex SQL Server stored procedures and coordinate work across several databases, then expose it through clean .NET Core APIs and Blazor or Angular front ends, deployed on Azure through GitHub Actions.</p>
+      <p>At Sobha I was a developer and team lead at once: I guided an offshore team of five for more than a year and a half and ran first-round interviews for new hires. I'm working toward solution architecture and technical program leadership, backed by PMP and CSM certifications.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--plane2)}
+.tl{margin-top:32px;border-top:2px solid var(--line)}
+.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:8px 48px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.job .co{font-weight:800;font-size:20px;line-height:1.2}
+.job .meta{font-size:14px;color:var(--mute);margin-top:4px}
+.job ul{margin:8px 0 0;padding-left:20px}
+.job li+li{margin-top:6px}
+.tag{display:inline-block;background:var(--hi);color:var(--hiink);font-size:13px;font-weight:700;padding:2px 8px;margin-top:8px}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="tl">
+      <article class="job">
+        <div><div class="co">Core42 (G42)</div><div class="meta">Abu Dhabi · Aug 2026 – present</div><span class="tag">Current</span></div>
+        <div><h3>Principal Engineer, Application Development</h3>
+          <ul><li>Building application features on a government-facing platform for a public-sector client.</li><li>Working in an AI-assisted workflow with Cursor alongside the engineering team.</li></ul></div>
+      </article>
+      <article class="job">
+        <div><div class="co">Sobha Realty</div><div class="meta">Dubai · Real estate</div></div>
+        <div><h3>Developer cum Team Lead</h3>
+          <ul><li>Guided an offshore team of five developers for 1.5+ years and conducted first-round candidate interviews.</li><li>Built .NET Core Web APIs, Blazor WebAssembly apps and SQL Server logic with Azure AD single sign-on.</li><li>Ran workloads on Azure App Services, Functions and AKS, with Key Vault, Application Insights and Blob Storage.</li><li>Contributed to a Node.js and React sales dashboard and approval system that moved Joget workflows in-house, delivered on schedule in five months.</li><li>Used Claude Code and GitHub Copilot day to day.</li></ul></div>
+      </article>
+      <article class="job">
+        <div><div class="co">Tekzone</div><div class="meta">Dubai · Industrial construction</div></div>
+        <div><h3>Software Developer (sole developer)</h3>
+          <ul><li>Built and owned three to four business applications end to end.</li><li>Led their migration from on-premise servers to AWS.</li></ul></div>
+      </article>
+      <article class="job">
+        <div><div class="co">Elite Co.</div><div class="meta">Dubai · Logistics</div></div>
+        <div><h3>Software Developer</h3>
+          <ul><li>One of a five-person team supporting logistics systems across five GCC markets.</li></ul></div>
+      </article>
+      <article class="job">
+        <div><div class="co">Sanisoft</div><div class="meta">Dubai · HR systems</div></div>
+        <div><h3>Software Developer</h3>
+          <ul><li>Started my career building .NET and SQL Server applications for HR processes.</li></ul></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin-top:32px}
+.card{border:1px solid var(--rule);border-top:2px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.card .kind{font-size:14px;color:var(--mute);font-weight:600}
+.card p{color:var(--mute)}
+.arch{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:14px;font-weight:600}
+.arch span{background:var(--plane);padding:4px 10px;white-space:nowrap}
+.arch i{font-style:normal;color:var(--mute)}
+.status{align-self:flex-start;font-size:13px;font-weight:700;padding:2px 8px;border:1px solid var(--line)}
+.status.live{background:var(--hi);color:var(--hiink);border-color:var(--hi)}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <div class="grid">
+      <article class="card">
+        <span class="kind">Personal · Cloud architecture</span>
+        <h3>Team Task Tracker</h3>
+        <p>A full-stack team task app built step by step to practise production AWS architecture: containerised API, managed database and serverless jobs.</p>
+        <div class="arch"><span>React · Vercel</span><i>→</i><span>Node/Express · ECS Fargate</span><i>→</i><span>RDS PostgreSQL</span><i>+</i><span>Lambda</span></div>
+        <span class="status">In progress</span>
+      </article>
+      <article class="card">
+        <span class="kind">Personal · Applied AI</span>
+        <h3>.NET 10 AI assistant</h3>
+        <p>A local LLM service in .NET, growing in three stages: chat through Microsoft.Extensions.AI and Ollama, then function calling, then retrieval over PDF documents.</p>
+        <div class="arch"><span>.NET 10 Web API</span><i>→</i><span>Microsoft.Extensions.AI</span><i>→</i><span>Ollama</span><i>+</i><span>RAG over PDFs</span></div>
+        <span class="status">In progress</span>
+      </article>
+      <article class="card">
+        <span class="kind">Sobha Realty · Workflow migration</span>
+        <h3>Sales dashboard &amp; approvals</h3>
+        <p>Replaced Joget-hosted sales approval workflows with an in-house dashboard and approval system. Five-month AI-assisted build, delivered on schedule.</p>
+        <div class="arch"><span>React</span><i>→</i><span>Node.js</span><i>→</i><span>MySQL</span><i>on</i><span>Azure</span></div>
+        <span class="status live">Shipped</span>
+      </article>
+      <article class="card">
+        <span class="kind">Tekzone · Cloud migration</span>
+        <h3>On-premise to AWS</h3>
+        <p>As the only developer, moved the company's three to four line-of-business applications off local servers and onto AWS.</p>
+        <div class="arch"><span>.NET apps</span><i>→</i><span>SQL Server</span><i>→</i><span>AWS</span></div>
+        <span class="status live">Shipped</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{background:var(--plane2)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px 40px;margin-top:32px}
+.cols h3{padding-bottom:10px;border-bottom:2px solid var(--line);margin-bottom:12px}
+.cols ul{list-style:none;margin:0;padding:0}
+.cols li{padding:6px 0;border-bottom:1px solid var(--rule)}
+</style>
+<section class="band skills" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="cols">
+      <div><h3>Backend</h3><ul><li>C#, .NET Core 8 / 10 Web API</li><li>Dapper</li><li>Node.js, Express</li><li>Azure Functions</li><li>RFID / IoT integration</li></ul></div>
+      <div><h3>Data</h3><ul><li>SQL Server, complex stored procedures</li><li>Multi-database orchestration</li><li>PostgreSQL, Oracle</li><li>MySQL, SQLite</li></ul></div>
+      <div><h3>Frontend</h3><ul><li>Blazor WebAssembly</li><li>Angular</li><li>React</li></ul></div>
+      <div><h3>Cloud &amp; DevOps</h3><ul><li>Azure App Services, AKS</li><li>Azure AD SSO, Key Vault</li><li>Application Insights, Blob Storage</li><li>GitHub Actions CI/CD</li><li>AWS (migration, ECS, RDS, Lambda)</li></ul></div>
+      <div><h3>Ways of working</h3><ul><li>Team leadership and hiring</li><li>Scrum (CSM)</li><li>Project management (PMP)</li><li>AI-assisted development: Claude Code, Copilot, Cursor</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:32px}
+.cred{padding:20px;background:var(--plane)}
+.cred b{display:block;font-size:22px;font-weight:800;letter-spacing:-.01em}
+.cred span{color:var(--mute);font-size:15px}
+</style>
+<section class="band" id="credentials">
+  <div class="wrap">
+    <h2>Certifications &amp; education</h2>
+    <div class="creds">
+      <div class="cred"><b>PMP</b><span>Project Management Professional, 2026</span></div>
+      <div class="cred"><b>CSM</b><span>Certified ScrumMaster</span></div>
+      <div class="cred"><b>B.Tech, Computer Science</b><span>College of Engineering Trivandrum, University of Kerala, 2013</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg)}
+.contact h2{font-size:clamp(36px,5.4vw,64px)}
+.contact .row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 56px;align-items:end}
+.contact p{margin-top:14px;font-size:17px;opacity:.8;max-width:52ch}
+.clist{display:grid;gap:10px}
+.clist a,.clist div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--bg) 30%,transparent);text-decoration:none;font-weight:600}
+.clist a:hover{color:var(--hi)}
+.clist small{opacity:.7;font-weight:500;overflow-wrap:anywhere;text-align:right}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--rule)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:700px){.contact .row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap row">
+    <div>
+      <h2>Let's build something that lasts</h2>
+      <p>Open to conversations about senior engineering, solution architecture and technical leadership roles in Dubai and the UAE.</p>
+    </div>
+    <div class="clist">
+      <a href="https://github.com/sumayyashahul-git">GitHub <small>github.com/sumayyashahul-git</small></a>
+      <div>Location <small>Dubai, UAE</small></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Sumayya Shahul</span><a href="#top">Back to top</a></div></footer>
+
+</body>
+</html>

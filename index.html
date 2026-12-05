@@ -44,7 +44,7 @@ p{margin:0}
 .links{display:flex;flex-wrap:wrap;gap:4px 20px}
 .links a{text-decoration:none;font-weight:500;padding:8px 0;color:var(--mute)}
 .links a:hover{color:var(--ink)}
-@media(max-width:600px){.links{gap:2px 14px;font-size:15px}}
+@media(max-width:700px){.nav .wrap{flex-wrap:nowrap;gap:12px;padding:8px 16px}.brand{font-size:0;gap:0}.mono{font-size:13px;width:34px;height:34px}.links{flex-wrap:nowrap;overflow-x:auto;gap:18px;font-size:15px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}.links::-webkit-scrollbar{display:none}.links a{flex:none;white-space:nowrap;padding:10px 0}}
 </style>
 <nav class="nav" aria-label="Main">
   <div class="wrap">
@@ -80,6 +80,7 @@ p{margin:0}
 .cursor{display:inline-block;width:8px;height:1.1em;background:var(--hi);vertical-align:-3px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 @media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.code pre{min-height:0;font-size:13px}}
+@media(max-width:600px){.code pre{font-size:min(10.8px,2.7vw);padding:14px 12px;line-height:1.7}}
 </style>
 <header class="band hero" id="top">
   <div class="wrap hgrid">
@@ -97,15 +98,15 @@ p{margin:0}
       <div class="bar"><i></i><i></i><i></i><span>Engineer.cs</span></div>
 <pre id="code"><span class="k">var</span> me = <span class="k">new</span> <span class="t">Engineer</span>
 {
-    Name     = <span class="s">"Sumayya Shahul"</span>,
-    Role     = <span class="s">"Lead Software Engineer"</span>,
-    BasedIn  = <span class="s">"Dubai, UAE"</span>,
-    Backend  = [<span class="s">".NET 10"</span>, <span class="s">"C#"</span>, <span class="s">"YARP"</span>],
-    Frontend = [<span class="s">"Angular"</span>, <span class="s">"React"</span>, <span class="s">"Blazor"</span>],
-    Data     = [<span class="s">"SQL Server"</span>, <span class="s">"Oracle"</span>],
-    Cloud    = <span class="s">"Azure"</span>,
-    AiTools  = [<span class="s">"Cursor"</span>, <span class="s">"Claude Code"</span>, <span class="s">"Copilot"</span>],
-    Certs    = [<span class="s">"PMP"</span>, <span class="s">"CSM"</span>]
+  Name     = <span class="s">"Sumayya Shahul"</span>,
+  Role     = <span class="s">"Lead Software Engineer"</span>,
+  BasedIn  = <span class="s">"Dubai, UAE"</span>,
+  Backend  = [<span class="s">".NET 10"</span>, <span class="s">"C#"</span>, <span class="s">"YARP"</span>],
+  Frontend = [<span class="s">"Angular"</span>, <span class="s">"React"</span>, <span class="s">"Blazor"</span>],
+  Data     = [<span class="s">"SQL Server"</span>, <span class="s">"Oracle"</span>],
+  Cloud    = <span class="s">"Azure"</span>,
+  AiTools  = [<span class="s">"Cursor"</span>, <span class="s">"Claude Code"</span>, <span class="s">"Copilot"</span>],
+  Certs    = [<span class="s">"PMP"</span>, <span class="s">"CSM"</span>]
 };
 
 <span class="c">// await me.ShipAsync(yourNextPlatform);</span><span class="cursor"></span></pre>
@@ -116,6 +117,7 @@ p{margin:0}
 <style>
 .stats{background:var(--plane2);border-bottom:1px solid var(--rule);padding:28px max(5vw,16px)}
 .stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px}
+@media(max-width:600px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}.stat span{font-size:14px}}
 .stat b{display:block;font-size:clamp(34px,3.6vw,44px);font-weight:800;line-height:1;color:var(--line);white-space:nowrap}
 .stat span{color:var(--mute);font-size:15px}
 </style>
@@ -166,9 +168,10 @@ p{margin:0}
 .case .tag{font-size:14px;font-weight:700;color:var(--blue)}
 .case h3{font-size:clamp(24px,2.6vw,30px);margin-top:6px}
 .case .chal{margin-top:12px;color:var(--mute);font-size:17px}
-.result{display:flex;align-items:baseline;gap:12px;margin-top:20px;padding:14px 18px;border-left:4px solid var(--ok);background:var(--bg)}
+.result{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:20px;padding:14px 18px;border-left:4px solid var(--ok);background:var(--bg)}
 .result b{font-size:28px;font-weight:800;color:var(--ok);white-space:nowrap}
-.result span{color:var(--mute);font-size:15px}
+.result span{color:var(--mute);font-size:15px;flex:1 1 200px}
+@media(max-width:600px){.result{flex-direction:column;gap:2px}.result span{flex:none}.case{padding:28px 0}.case h3{font-size:24px}.case .chal{font-size:16px}.hero h1{font-size:34px}.hero .lede{font-size:16.5px}.btn{flex:1 1 auto;justify-content:center}}
 .nda{display:flex;gap:8px;align-items:flex-start;margin-top:14px;font-size:14px;color:var(--mute)}
 .nda::before{content:"";flex:none;width:14px;height:16px;margin-top:3px;border-radius:3px;background:var(--mute);clip-path:polygon(15% 45%,15% 30%,30% 10%,70% 10%,85% 30%,85% 45%,100% 45%,100% 100%,0 100%,0 45%,15% 45%,30% 45%,70% 45%,70% 32%,60% 22%,40% 22%,30% 32%,30% 45%)}
 .built h4{margin:0 0 10px;font-size:15px;color:var(--mute);font-weight:600}
